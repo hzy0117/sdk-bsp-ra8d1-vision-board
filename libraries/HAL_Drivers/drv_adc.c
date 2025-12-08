@@ -128,3 +128,12 @@ static int ra_adc_init(void)
 }
 INIT_DEVICE_EXPORT(ra_adc_init);
 #endif
+
+
+
+
+        else
+        {
+            LOG_E("%s register failed", ra_adc[i].device_name);
+            result = -RT_ERROR;
+        }
